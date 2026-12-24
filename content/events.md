@@ -1,6 +1,7 @@
 # HumLUG Events:
 
 ## Lunch meetings:
+## For Christmas and Christmas Eve HumLug will meet for lunch and fun discussions this thursday at 11:30am at [Babe's Pizza](https://goo.gl/maps/bChPaDrPDU42) in Eureka. 
 ### HumLug meets for lunch and fun discussions about technology every friday at 11:30am at [Babe's Pizza](https://goo.gl/maps/bChPaDrPDU42) in Eureka. 
 
 ## Evening meetings:
